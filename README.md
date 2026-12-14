@@ -1,31 +1,10 @@
-# Introduction
-This is a simple NextJs application to showcase the use of the common React Hooks to help fellow developers understand react better.
+# React hooks: context and reducer
 
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
-
-## Getting Started (on developer mode)
-
-
-First, install the project's dependencies:
+A small Next.js task manager that shares its state with `useContext` and changes it with `useReducer`, so no component passes data down by hand.
 
 ```bash
 npm install
-# or
-yarn install
-# or
-pnpm install
+npm run dev     # http://localhost:3000/context-based-task-manager
 ```
 
-Then, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-## Key Pages
+Start with [`context.tsx`](app/context-based-task-manager/context.tsx).
